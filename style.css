@@ -772,7 +772,7 @@ img {
 }
 /* Mobile Responsive */
 
-@media (max-width: 650px) {
+/* @media (max-width: 650px) {
   .resume-card {
     padding: 35px 20px;
   }
@@ -785,4 +785,4 @@ img {
     /* width: 100%; */
     width: 80%;
   }
-}
+} */
