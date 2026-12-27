@@ -770,3 +770,18 @@ img {
     padding: 25px;
   }
 }
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+  .resume-card {
+    padding: 35px 20px;
+  }
+
+  .resume-buttons {
+    flex-direction: column;
+  }
+
+  .resume-buttons .btn {
+    width: 100%;
+  }
+}
