@@ -772,13 +772,13 @@ img {
 }
 /* Mobile Responsive */
 
-@media (max-width: 350px) {
+@media (max-width: 650px) {
   .resume-card {
     padding: 35px 20px;
   }
 
   .resume-buttons {
-    flex-direction: row;
+    flex-direction: column;
   }
 
   .resume-buttons .btn {
