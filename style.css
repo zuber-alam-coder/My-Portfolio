@@ -782,6 +782,7 @@ img {
   }
 
   .resume-buttons .btn {
-    width: 100%;
+    /* width: 100%; */
+    width: 80%;
   }
 }
